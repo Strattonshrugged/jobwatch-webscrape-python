@@ -54,7 +54,6 @@
   ],
   "https://jobs.lionsgate.com/": [],
   "https://careers.paramount.com/go/Paramount+/8717600/": [
-    "Lead Software Engineer (Java) in Test",
     "Manager, Software QA Engineering, Client Apps"
   ],
   "https://apply.workable.com/multimediallc/": [
@@ -73,11 +72,12 @@
   "https://www.vevo.com/jobs": [],
   "https://mubi.com/en/jobs": [],
   "https://jobs.apple.com/en-us/search?team=apps-and-frameworks-SFTWR-AF": [
+    "Accessibility Software Quality Engineer - Physical & Motor Tools and Framework",
+    "Accessibility Software Quality Engineer - Physical & Motor Tools and Framework 200697158-0836",
     "It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.",
-    "More than a billion people trust Photos with their most important memories. The Photos QA team keeps that experience reliable, fast, and polished across every Apple platform and iCloud. Every release depends on detailed, judgment-heavy work, triaging bugs, assessing risk, planning coverage, and qualifying builds. We\u2019re looking for a software engineer to build the tools and agentic AI systems for quality engineering that make that work faster and more consistent, without sacrificing accuracy.",
-    "Software Engineer, Photos QA Tools",
-    "Software Engineer, Photos QA Tools 200696365-0836",
-    "The Evolve Rotation Program is a full-time, two-year technical rotation program within Services at Apple for new graduates early in their careers. The program launches in Summer 2027 and offers you the opportunity to grow both personally..."
+    "Software Development Engineer in Test - Siri AI Quality Engineering",
+    "Software Development Engineer in Test - Siri AI Quality Engineering 200697131-0836",
+    "The Accessibility Quality & Livability team focuses on end-to-end testing of assistive technologies and the accessibility of Apple products to ensure that they are not only accessible but provide an exceptional experience for users with disabilities."
   ],
   "https://discord.com/careers": [
     "Spend some quality time with the next generation with 12+ weeks parental leave, as well as fertility, adoption, and surrogacy benefits."
@@ -190,7 +190,9 @@
   "https://circleci.com/careers/": [],
   "https://careers.boozallen.com/careers/SearchJobs": [],
   "https://www.gdit.com/careers/search/": [],
-  "https://careers.mantech.com/": [],
+  "https://careers.mantech.com/": [
+    "Quality Assurance Technician"
+  ],
   "https://careers.caci.com/": [],
   "https://www.accenture.com/us-en/careers/local/federal-careers": [
     "Industry Analyst Recognition",
@@ -206,6 +208,7 @@
     "Latest jobs"
   ],
   "https://www.foxcareers.com/Search/SearchResults?page=0&jobFunction=&brand=&subBrand=&brandCategory=&country=United%20States%20of%20America&location=&locationType=Remote&experienceLevel=&keyword=&language=undefined&latitude=0&longitude=0": [
+    "Quality Assurance",
     "To keep it simple, only locations with current postings are listed. We\u2019re always posting new jobs, so check back often to keep on top of the latest opportunities."
   ],
   "https://vizi.vizirecruiter.com/PENN-Entertainment-Properties-4467/index.html?pageSize=100&sortAlpha=true#?jobFamily=%5B%22Information%20Technology%20%26%20Engineering%22%5D": [],
