@@ -38,7 +38,9 @@
     "Browse our internships, apprenticeships, and new graduate"
   ],
   "https://careers.paramount.com/go/Pluto/8710500/": [],
-  "https://careers.paramount.com/go/Showtime/8710300/": [],
+  "https://careers.paramount.com/go/Showtime/8710300/": [
+    "Senior Software Engineer (Java) in Test"
+  ],
   "https://www.amcnetworks.com/careers/": [],
   "https://www.disneycareers.com/en/search-jobs": [
     "Disney Internships offer students and recent graduates the opportunity to work on Emmy Award-winning shows, create beloved films, and assist in projects that reach sports fans and guests worldwide.",
@@ -51,7 +53,9 @@
     "Vanuatu"
   ],
   "https://jobs.lionsgate.com/": [],
-  "https://careers.paramount.com/go/Paramount+/8717600/": [],
+  "https://careers.paramount.com/go/Paramount+/8717600/": [
+    "Senior Software Engineer (Java) in Test"
+  ],
   "https://apply.workable.com/multimediallc/": [
     "Manual QA Engineer - Multi Media, LLC"
   ],
@@ -71,6 +75,7 @@
     "It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.",
     "System Software QA Manager, Vision Products Software",
     "System Software QA Manager, Vision Products Software 200698800-0365",
+    "We\u2019re building the development workflow engine the powers Apple engineering - the backbone for every build, test, and deployment across the organization. Our mission is simple: help thousands of engineers move from idea to shipped code with fewer friction points. You\u2019ll take on complex, high-scale challenges: architecting APIs for millions of builds, detecting and surfacing failure insights before they cascade, and unifying disparate tools into one cohesive developer experience. If you\u2019re passionate about developer productivity and distributed systems, we have challenging problems waiting f...",
     "iPhone is the most popular camera in the world. The seamless integration of software and hardware has led to features like Portrait and Photographic Styles, which deliver experiences that are magical. The Camera team focuses on user experience by leveraging computer vision and image processing through machine learning. Our team works hard on products that ship to millions of people. We are looking for an automation engineer who is passionate about quality, automation, and performance to help us deliver the best Camera application to the world!"
   ],
   "https://discord.com/careers": [
