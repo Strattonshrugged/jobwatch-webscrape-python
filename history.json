@@ -30,6 +30,7 @@
   ],
   "https://jobs.philo.com/jobs": [],
   "https://careers.siriusxm.com/careers/jobs": [
+    "Android Test Automation Engineer",
     "Senior Quality Engineer - Test Automation"
   ],
   "https://www.weareroku.com/jobs/search": [],
@@ -51,9 +52,7 @@
   ],
   "https://jobs.lionsgate.com/": [],
   "https://careers.paramount.com/go/Paramount+/8717600/": [],
-  "https://apply.workable.com/multimediallc/": [
-    "Manual QA Engineer - Multi Media, LLC"
-  ],
+  "https://apply.workable.com/multimediallc/": [],
   "https://careers.versantmedia.com/find-a-job": [],
   "https://jobs.netflix.com/careers/engineering": [
     "Our Infrastructure Engineering team provides the backbone that powers Netflix's global scale and operations across all business verticals. We build and operate highly reliable, efficient, and secure infrastructure and platforms that drive business growth and innovation, balancing agility and velocity with appropriate risk management. Our Open Connect network ensures exceptional streaming quality and reliability, cost efficiency, and competitive advantage in content delivery. Our opinionated platforms for cloud, development, data, experimentation, and AI deliver intuitive experiences, streamlined workflows, and intelligent automation that continuously accelerate the productivity of Netflix's technical talent and enhance operational excellence. Our comprehensive security, privacy, and assurance capabilities safeguard our systems, data, and members across workforce, products, and technical systems (infrastructure, platforms, and applications) through preventative controls, identity and access management, threat detection and response, privacy engineering, and enterprise risk governance."
@@ -73,9 +72,11 @@
     "It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.",
     "Software Development Engineer in Test",
     "Software Development Engineer in Test 200699875-3543",
+    "Software Development Engineer in Test, Full Stack, Creativity Apps",
+    "Software Development Engineer in Test, Full Stack, Creativity Apps 200700503-0836",
+    "The Creativity Applications team is looking for a Software Development Engineer in Test who has experience in shipping iOS/macOS applications, cloud-based frameworks, and APIs with the highest quality, validating new and innovative on-device ML and AI features in the creative space. You will have the unique and rewarding opportunity to help shape upcoming ...",
     "The VideoApps QA team is responsible for ensuring the quality and reliability of Apple's second-party video editing applications, including Final Cut Pro for iPad and related products. As a Software Developer in Test, you will be at the intersection of engineering and quality assurance, designing and building the automated test infrastructure that powers our team's ability to ship world-class video software. This role offers a unique opportunity to shape how modern automation and AI/ML-driven workflows are adopted across the team.",
-    "We are looking for a Director to build and lead the evaluation and quality assurance function for one of our most ambitious multi-year engineering initiatives. This is a true 0-to-1, first-key-hire role: There is no existing team, tooling, or process to inherit. You will define how we measure quality across an entire product end to end, build the automation and evaluation infrastructure to do it at scale (or borrow other teams' infrastructure), and build and lead the organization that runs it.",
-    "We\u2019re building the development workflow foundations that power how Apple\u2019s operating systems are built, tested, and released. Our mission: help software engineers across Apple move effortlessly from idea to shipped code running on your Apple devices."
+    "We are looking for a Director to build and lead the evaluation and quality assurance function for one of our most ambitious multi-year engineering initiatives. This is a true 0-to-1, first-key-hire role: There is no existing team, tooling, or process to inherit. You will define how we measure quality across an entire product end to end, build the automation and evaluation infrastructure to do it at scale (or borrow other teams' infrastructure), and build and lead the organization that runs it."
   ],
   "https://discord.com/careers": [
     "Spend some quality time with the next generation with 12+ weeks parental leave, as well as fertility, adoption, and surrogacy benefits."
