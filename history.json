@@ -5,6 +5,7 @@
   ],
   "https://www.nbcunicareers.com/business/peacock": [
     "Associate SDET (Software Development Engineer in Test) - New York",
+    "Senior Controls Engineer - Factory Acceptance Testing - Bedford",
     "Universal Studios Hollywood, Food & Beverage, Food Quality & Safety Internship \u2013 Summer 2027 - Universal City"
   ],
   "https://careers.paramount.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_customfield1=Technology&optionsFacetsDD_customfield2=&optionsFacetsDD_customfield3=": [
@@ -66,20 +67,7 @@
   "https://www.vevo.com/jobs": [],
   "https://mubi.com/en/jobs": [],
   "https://jobs.apple.com/en-us/search?team=apps-and-frameworks-SFTWR-AF": [
-    "Apple Arcade is a family-friendly gaming service available on the App Store. Arcade\u2019s incredible catalog is available to play on iPhone, iPad, Mac, Apple TV, and Apple Vision Pro, and all games are free of ads and in-app purchases. Players can step into the shoes of their favorite sports stars in games like NFL Retro Bowl \u201927 or NBA 2K27 Arcade Edition, score the highest hand in the poker-inspired, deck-building sensation Balatro+, sneak around as a mischievous Sasquatch in Sneaky Sasquatch, or explore hundreds of other games, both new and old, from their favorite genres.",
-    "Director, Evaluation and Quality Assurance, Services Special Projects",
-    "Director, Evaluation and Quality Assurance, Services Special Projects 200688194-0836",
-    "It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.",
-    "Software Development Engineer in Test",
-    "Software Development Engineer in Test 200699875-3543",
-    "Software Development Engineer in Test, Full Stack, Creativity Apps",
-    "Software Development Engineer in Test, Full Stack, Creativity Apps 200700503-0836",
-    "The Creativity Applications team is looking for a Software Development Engineer in Test who has experience in shipping iOS/macOS applications, cloud-based frameworks, and APIs with the highest quality, validating new and innovative on-device ML and AI features in the creative space. You will have the unique and rewarding opportunity to help shape upcoming ...",
-    "The VideoApps QA team is responsible for ensuring the quality and reliability of Apple's second-party video editing applications, including Final Cut Pro for iPad and related products. As a Software Developer in Test, you will be at the intersection of engineering and quality assurance, designing and building the automated test infrastructure that powers our team's ability to ship world-class video software. This role offers a unique opportunity to shape how modern automation and AI/ML-driven workflows are adopted across the team.",
-    "We are looking for a Director to build and lead the evaluation and quality assurance function for one of our most ambitious multi-year engineering initiatives. This is a true 0-to-1, first-key-hire role: There is no existing team, tooling, or process to inherit. You will define how we measure quality across an entire product end to end, build the automation and evaluation infrastructure to do it at scale (or borrow other teams' infrastructure), and build and lead the organization that runs it.",
-    "We are looking for a highly motivated engineer with strong software development, continuous testing, interpersonal and language skills who will work cross-functionally to take our tools and processes to the next level.",
-    "We are the Apple Services Engineering (ASE) Security Red Team. We focus on deep technical security review work of critical ASE services and infrastructure. These security reviews will be scoped and focused on review depth and quality. We are growing our team and looking an AI Security Engineer to lead deep reviews that identify meaningful security improvement opportunities. In this role, you will work closely with the AI platform teams, security engineering, InfoSec, privacy, SRE, detection, and design review teams to keep Apple's services and AI agents secure for our users. You will identi...",
-    "We're building the large-scale data foundation that powers private, personalized experiences across Apple platforms. Our team designs and operates the systems that ingest, unify, and understand information at massive scale, turning petabytes of data from many sources into a single, high-quality, richly structured representation. Intelligent search and on-device experiences rely on this foundation, and we build it with an uncompromising bar for data quality, freshness, and privacy."
+    "It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability."
   ],
   "https://discord.com/careers": [
     "Spend some quality time with the next generation with 12+ weeks parental leave, as well as fertility, adoption, and surrogacy benefits."
@@ -191,7 +179,9 @@
   "https://circleci.com/careers/": [],
   "https://careers.boozallen.com/careers/SearchJobs": [],
   "https://www.gdit.com/careers/search/": [],
-  "https://careers.mantech.com/": [],
+  "https://careers.mantech.com/": [
+    "Software Test Engineer"
+  ],
   "https://careers.caci.com/": [],
   "https://www.accenture.com/us-en/careers/local/federal-careers": [
     "Industry Analyst Recognition",
@@ -256,6 +246,7 @@
     "How curiosity in video gaming led to a technical graduate apprenticeship at Leidos",
     "Intern and New Graduate Jobs",
     "Quality Assurance",
+    "Test Engineer",
     "Testing"
   ]
 }
