@@ -5,8 +5,7 @@
   ],
   "https://www.nbcunicareers.com/business/peacock": [
     "Associate SDET (Software Development Engineer in Test) - New York",
-    "Senior Controls Engineer - Factory Acceptance Testing - Bedford",
-    "Universal Studios Hollywood, Food & Beverage, Food Quality & Safety Internship \u2013 Summer 2027 - Universal City"
+    "Senior Controls Engineer - Factory Acceptance Testing - Bedford"
   ],
   "https://careers.paramount.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_customfield1=Technology&optionsFacetsDD_customfield2=&optionsFacetsDD_customfield3=": [
     "Lead, Live Video Quality Engineer"
@@ -39,7 +38,9 @@
     "Browse our internships, apprenticeships, and new graduate"
   ],
   "https://careers.paramount.com/go/Pluto/8710500/": [],
-  "https://careers.paramount.com/go/Showtime/8710300/": [],
+  "https://careers.paramount.com/go/Showtime/8710300/": [
+    "Lead Software Engineer (Java) in Test"
+  ],
   "https://www.amcnetworks.com/careers/": [],
   "https://www.disneycareers.com/en/search-jobs": [
     "Disney Internships offer students and recent graduates the opportunity to work on Emmy Award-winning shows, create beloved films, and assist in projects that reach sports fans and guests worldwide.",
@@ -52,7 +53,9 @@
     "Vanuatu"
   ],
   "https://jobs.lionsgate.com/": [],
-  "https://careers.paramount.com/go/Paramount+/8717600/": [],
+  "https://careers.paramount.com/go/Paramount+/8717600/": [
+    "Lead Software Engineer (Java) in Test"
+  ],
   "https://apply.workable.com/multimediallc/": [],
   "https://careers.versantmedia.com/find-a-job": [],
   "https://jobs.netflix.com/careers/engineering": [
@@ -180,7 +183,7 @@
   "https://careers.boozallen.com/careers/SearchJobs": [],
   "https://www.gdit.com/careers/search/": [],
   "https://careers.mantech.com/": [
-    "Software Test Engineer"
+    "Data Quality Assurance Analyst"
   ],
   "https://careers.caci.com/": [],
   "https://www.accenture.com/us-en/careers/local/federal-careers": [
@@ -246,7 +249,6 @@
     "How curiosity in video gaming led to a technical graduate apprenticeship at Leidos",
     "Intern and New Graduate Jobs",
     "Quality Assurance",
-    "Test Engineer",
     "Testing"
   ]
 }
