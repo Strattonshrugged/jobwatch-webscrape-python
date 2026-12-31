@@ -51,9 +51,7 @@
     "Vanuatu"
   ],
   "https://jobs.lionsgate.com/": [],
-  "https://careers.paramount.com/go/Paramount+/8717600/": [
-    "Lead Software Engineer (Java) in Test"
-  ],
+  "https://careers.paramount.com/go/Paramount+/8717600/": [],
   "https://apply.workable.com/multimediallc/": [],
   "https://careers.versantmedia.com/find-a-job": [],
   "https://jobs.netflix.com/careers/engineering": [
@@ -224,7 +222,6 @@
   "https://www.careers.peraton.com/search-jobs": [],
   "https://searchcareers.caci.com/careers?query=&location=Washington": [
     "Automation Engineer/Tester - Remote (Any State)",
-    "Data Test Engineer - Remote (Any State)",
     "HCM Test Automation & Quality Engineer - Remote (Any State)",
     "NeoLoad Performance Test Engineer - Remote (Any State)",
     "SAP SCM Software Test Engineer - Remote (Any State)",
@@ -248,6 +245,7 @@
     "Graduate stories from our Australian office",
     "How curiosity in video gaming led to a technical graduate apprenticeship at Leidos",
     "Intern and New Graduate Jobs",
+    "Middleware Integration & Test Engineer",
     "Quality Assurance",
     "Testing"
   ]
